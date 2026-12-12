@@ -1,0 +1,47 @@
+.env
+client_secret.json
+token.json
+.venv/
+__pycache__/
+*.pyc
+# Private credentials
+.env
+.env.*
+!.env.example
+client_secret*.json
+token*.json
+credentials*.json
+
+# Virtual environments
+.venv/
+.voice_env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Backups
+backup_*/
+*_backup.py
+*.bak
+
+# Local project data
+projects/
+thumbnails/
+videos/
+voice_assets/
+
+# Media files
+*.mp3
+*.mp4
+*.wav
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor settings
+.vscode/
+.idea/
